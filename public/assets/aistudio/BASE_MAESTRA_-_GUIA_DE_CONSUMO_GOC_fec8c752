@@ -1,0 +1,19 @@
+TABLA MAESTRA · GUÍA DE CONSUMO
+Esta tabla es la fuente de datos de la guía. Un renglón por cada línea que aparece en la guía (un mismo lugar puede salir en varios servicios).
+
+QUÉ SE EDITA CADA SEMANA
+"• Hoja ""Maestra"": columnas F (Horario), G (Días de cierre), O (Activo esta semana) y P (Nota temporal de la semana)."
+"• Hoja ""Textos fijos"": la celda B2 (vigencia de la guía)."
+"• Los números de mapa (col. C), los accesos ✓ / $ (K-M) y los iconos NO se tocan, salvo que el hotel los modifique."
+
+IMPORTANTE: REVISAR ANTES DE USAR
+"Esta tabla se llenó leyendo la guía PDF del 09-15 NOV 2026. Los textos y horarios se copiaron tal cual, pero los accesos (✓ / $) y el tipo de ícono del mapa"
+"(columnas K, L, M y N, con encabezado color ámbar) son gráficos en el PDF y deben ser verificados renglón por renglón por quien arma la guía."
+
+CÓMO SE LEEN LAS COLUMNAS
+"• Grand Oasis Cancún / The Pyramid Cancún / Sian Ka'an: ✓ = incluido, $ = con costo adicional (mismo orden que las 3 columnas de la guía)."
+• Reservación = muestra el ícono del reloj. Solo adultos = muestra el ícono 18+. Asterisco = muestra el * junto al nombre.
+"• Días de cierre: se escribe tal como sale en la guía (ej. LUN-MON); la guía añade ""CIERRA | CLOSED"" automáticamente. Dejar vacío si no cierra."
+• Horario: dejar vacío en los Beach Clubs que usan el horario del encabezado (10:00-18:00 H).
+• Activo esta semana = NO oculta ese renglón de la guía sin borrarlo (útil si un lugar cierra temporalmente).
+"• Nota temporal: para avisos de una sola semana (ej. ""Abre el viernes 06""); no cambia la información permanente."

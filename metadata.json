@@ -1,0 +1,6 @@
+{
+  "name": "Oasis Guía de Consumo Studio",
+  "description": "Plataforma editorial y base de datos maestra sincronizada con Google Sheets para diseñar, gestionar y exportar en PDF la Guía de Consumo semanal de Oasis Hotels & Resorts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
